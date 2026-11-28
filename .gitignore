@@ -1,0 +1,29 @@
+# Database
+db.sqlite3
+*.sqlite3
+*.sqlite3-journal
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+api-test.http
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# React
+node_modules/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
