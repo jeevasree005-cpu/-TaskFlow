@@ -174,6 +174,14 @@ The React frontend communicates with the Django backend through REST API endpoin
 
 ```text
 
+
+
+\## Project Structure
+
+
+
+```text
+
 TaskFlow/
 
 ├── accounts/
@@ -220,6 +228,8 @@ TaskFlow/
 
 │   ├── src/
 
+│   │   ├── assets/
+
 │   │   ├── App.jsx
 
 │   │   ├── Home.jsx
@@ -234,9 +244,13 @@ TaskFlow/
 
 │   │   ├── Tasks.jsx
 
-│   │   └── Notifications.jsx
+│   │   ├── Notifications.jsx
+
+│   │   └── main.jsx
 
 │   ├── package.json
+
+│   ├── package-lock.json
 
 │   └── vite.config.js
 
@@ -249,6 +263,10 @@ TaskFlow/
 └── README.md
 
 ```
+
+
+
+
 
 
 
